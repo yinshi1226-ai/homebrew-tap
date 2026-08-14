@@ -24,7 +24,7 @@ brew upgrade --cask lidassistant
 ## How the cask is published
 
 1. Tag a new version in the [main repo](https://github.com/yinshi1226-ai/LidAssistant) (`git tag vX.Y.Z && git push origin vX.Y.Z`);
-2. The [Release workflow](https://github.com/yinshi1226-ai/LidAssistant/actions) builds and uploads `盒盖助手.app.zip` + `SHA256SUMS`;
+2. The [Release workflow](https://github.com/yinshi1226-ai/LidAssistant/actions) builds and uploads `LidAssistant.zip` + `SHA256SUMS`;
 3. Bump `Casks/lidassistant.rb` with the new version and sha256.
 
 See [SECURITY.md](https://github.com/yinshi1226-ai/LidAssistant/blob/main/SECURITY.md) for the security model (zero telemetry, least privilege).

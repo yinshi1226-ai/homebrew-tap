@@ -1,8 +1,8 @@
 cask "lidassistant" do
   version "1.6.0"
-  sha256 "3c880671b2e23738333aa90539a9ec208618ca628026a2ea8a91f246268ae316"
+  sha256 "1a6af8f9e123d37ae6859d16d536a90ec619b1e40e032bdab328251939e8add4"
 
-  url "https://github.com/yinshi1226-ai/LidAssistant/releases/download/v#{version}/%E7%9B%92%E7%9B%96%E5%8A%A9%E6%89%8B.app.zip"
+  url "https://github.com/yinshi1226-ai/LidAssistant/releases/download/v#{version}/LidAssistant.zip"
   name "LidAssistant"
   name "盒盖助手"
   desc "macOS menu-bar app: control lid-close sleep with AI-task awareness (pmset disablesleep)"
