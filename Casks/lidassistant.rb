@@ -1,6 +1,6 @@
 cask "lidassistant" do
-  version "1.6.0"
-  sha256 "1a6af8f9e123d37ae6859d16d536a90ec619b1e40e032bdab328251939e8add4"
+  version "1.7.0"
+  sha256 "1a8d2f14b2e0905a67eadbb8eea2f12e94ec867ae54c419c7283e867903d1a91"
 
   url "https://github.com/yinshi1226-ai/LidAssistant/releases/download/v#{version}/LidAssistant.zip"
   name "LidAssistant"
